@@ -39,7 +39,7 @@ jobs:
           cache-dependency-path: source/site/package-lock.json
       - name: Load editorial files
         run: |
-          cp content/events.json content/results.json source/site/content/
+          cp content/events.json content/results.json content/stories.json source/site/content/
           cp -R uploads/photos/. source/site/uploads/photos/
           cp -R uploads/documents/. source/site/uploads/documents/
       - name: Build and validate
