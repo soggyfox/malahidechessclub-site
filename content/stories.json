@@ -16,6 +16,15 @@
     "title": "QOTD",
     "date": "2026-12-23",
     "body": "They call him JK because he’s a joke.\r\n\r\nIf you have a party and need jk as an attendee. Just cancel the party.",
-    "id": "c4e217fb-20d7-4a0b-ad94-1379e5dfaaf9"
+    "id": "c4e217fb-20d7-4a0b-ad94-1379e5dfaaf9",
+    "reactions": {
+      "whitePawn": 1
+    },
+    "reactionSessions": {
+      "23897ec68626cc05f272e55c0f9bcb2f50826b71df2d56bb324f595c8a768618": {
+        "reaction": "whitePawn",
+        "expires": 1798067759
+      }
+    }
   }
 ]
