@@ -46,6 +46,7 @@ jobs:
         working-directory: source/site
         env:
           ASTRO_TELEMETRY_DISABLED: "1"
+          ADMIN_URL: ${{ vars.ADMIN_URL }}
         run: |
           npm ci
           npm run build
